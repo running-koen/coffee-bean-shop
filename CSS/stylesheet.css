@@ -2,7 +2,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
   padding: 0;
-  background-color: #025240;
+  background-color: rgba(255, 235, 59, 0.9);
 }
 
 header {
@@ -23,7 +23,7 @@ nav a:link {
   color: #ff7b8b;
   padding: 0.5rem 2rem;
   margin: 0 1rem;
-  border: solid 2px #ffdc27;
+  border: solid 2px hsl(50, 94%, 88%);
   text-decoration: none;
 }
 
@@ -49,8 +49,8 @@ p {
 }
 
 footer {
-  background-color: #025240;
-  color: #fff;
+  background-color: rgba(255, 235, 59, 0.9);
+  color: #333;
   text-align: center;
   padding: 10px 0;
   bottom: 0;
